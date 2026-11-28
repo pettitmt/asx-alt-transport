@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-11-21T00:52:35.499417+00:00",
+  "fetched_at": "2026-11-28T02:03:19.353943+00:00",
   "source_kind": "markitdigital_directory",
   "source_url": "https://asx.api.markitdigital.com/asx-research/1.0/companies/directory/file?access_token=83ff96335c2d45a094df02a206a39ff4",
-  "row_count": 1831,
-  "size_bytes": 134576,
-  "checksum_sha256": "594c790a0653286a1ba6bd8d3ed7acd14b2a8643392c3e928ea9cf15d9f3527b"
+  "row_count": 1825,
+  "size_bytes": 134127,
+  "checksum_sha256": "6f2638da435354925eb26a9045d2b3e4f54f58580b23999c23217e2b67effc44"
 }
